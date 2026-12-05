@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+    <title>Joke of the Day! </title>
+<style>
+    body{
+        background-color:bisque;
+        text-align:center;
+        padding:0;
+	    margin:0;
+	    box-sizing: border-box;
+    }
+    button{
+        background-color:rgb(245, 68, 68);
+        text-align:center;
+        padding:10px;
+        border: 2px solid black; 
+	    box-shadow: 3px 3px 0px black;
+	    border-radius:3px;
+        cursor: pointer;
+    }
+    p{
+        text-align: center;
+        font-family: 'Courier New', Courier, monospace;
+        font-weight: 600;
+    }
+    .card{
+        background-color: rgb(208, 165, 108);
+	    border:3px solid black;
+	    box-shadow: 8px 8px 0px black;
+	    border-radius: 10px;
+	    padding: 40px;
+	    max-width: 500px;
+	    width:90%;
+	    text-align: center;
+	    margin: 200px auto;
+    }
+    footer{
+        background-color:azure;
+        bottom:0;
+        width:100%;
+        position: fixed;
+        margin: 0;
+        padding:10px;
+        font-family:'Courier New', Courier, monospace;
+    }
+    h1{
+        text-align: center;
+        font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+        font-weight: 500;
+    }
+</style>
+
+<main class="card">
+
+    <h1>Joke of the Day!</h1><br>
+    <button onclick="tell()" \>Click for a joke</button><br>
+    <p id="joke"></p>
+</main>
+
+        <footer>Hope u like it!</footer>
+
+<script>
+const jokes = [
+        "Why did the chicken cross the road? To get to the other side!",
+        "What do you call a fake noodle? An impasta.",
+        "Why don't scientists trust atoms? Because they make up everything.",
+        "What do you call a bear with no teeth? A gummy bear.",
+        "I'm reading a book about anti-gravity. It's impossible to put down.",
+        "I used to hate facial hair, but then it grew on me.",
+        "What's the best thing about Switzerland? I don't know, but the flag is a big plus.",
+        "Why did the scarecrow win an award? He was outstanding in his field.",
+        "How does a penguin build its house? Igloos it together.",
+        "What do you call a fish wearing a bowtie? Sofishticated.",
+    ];
+
+    function tell() {
+        const randomIndex = Math.floor(Math.random() * jokes.length);
+        document.getElementById("joke").innerHTML = jokes[randomIndex];
+    }
+</script>
+</body>
+</html>
